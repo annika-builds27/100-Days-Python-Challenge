@@ -1,0 +1,12 @@
+
+class Solution:
+    def isPowerOfTwo(self, n: int) -> bool:
+        return n > 0 and (n & (n - 1)) == 0
+
+n = 16
+
+obj = Solution()
+result = obj.isPowerOfTwo(n)
+
+print("Input:", n)
+print("Is Power of Two:", result)
