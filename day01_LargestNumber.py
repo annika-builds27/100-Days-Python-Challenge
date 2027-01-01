@@ -1,9 +1,0 @@
-numbers = [15, 30, 10, 45, 20]
-
-largest = numbers[0]
-
-for num in numbers:
-    if num > largest:
-        largest = num
-
-print(largest)
